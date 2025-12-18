@@ -73,7 +73,7 @@ public class MainActivity extends AppCompatActivity {
 
     public boolean onPrepareOptionsMenu(Menu menu){
         menu.findItem(R.id.opcion_configuracion).setEnabled(false);
-        return true;
+        return super.onPrepareOptionsMenu(menu);
     }
 
     @Override
